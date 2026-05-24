@@ -16,5 +16,9 @@
     "svelte": "^5.45.2",
     "tailwindcss": "^4.2.1",
     "vite": "^7.3.1"
+  },
+  "dependencies": {
+    "vis-data": "^8.0.4",
+    "vis-network": "^10.1.0"
   }
 }
